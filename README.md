@@ -21,7 +21,7 @@ Check out the live demo of the website: [Text-editor Website](https://texteditor
 ## Installation
 
 1. Clone the repository: `git clone https://github.com/SomnathKar000/Text-editor.git`
-2. Navigate to the project directory: `cd Text-sditor`
+2. Navigate to the project directory: `cd Text-editor`
 3. Install the dependencies: `npm install`
 
 ## Usage
